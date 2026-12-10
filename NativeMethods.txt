@@ -6,6 +6,8 @@ FindWindow
 
 GetWindowRgnBox
 GetDpiForWindow
+USER_DEFAULT_SCREEN_DPI
+MulDiv
 CreateRectRgn
 SetWindowRgn
 

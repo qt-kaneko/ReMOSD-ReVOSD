@@ -1,33 +1,26 @@
 {
-  "version": "2.0.0",
-  "tasks": [
-    {
-      "label": "Build ReMOSD",
-      "command": "dotnet",
-      "args": ["build", "-p:DefineConstants=REMOSD"],
-      "problemMatcher": "$msCompile",
-      "group": {"kind": "build"}
-    },
-    {
-      "label": "Build ReVOSD",
-      "command": "dotnet",
-      "args": ["build", "-p:DefineConstants=REVOSD"],
-      "problemMatcher": "$msCompile",
-      "group": {"kind": "build"}
-    },
-    {
-      "label": "Publish ReMOSD",
-      "command": "dotnet",
-      "args": ["publish", "-p:DefineConstants=REMOSD"],
-      "problemMatcher": "$msCompile",
-      "group": {"kind": "build"}
-    },
-    {
-      "label": "Publish ReVOSD",
-      "command": "dotnet",
-      "args": ["publish", "-p:DefineConstants=REVOSD"],
-      "problemMatcher": "$msCompile",
-      "group": {"kind": "build"}
-    }
-  ]
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Publish ReMOSD",
+            "command": "dotnet",
+            "args": ["publish", "ReMOSD.cs", "-p:AssemblyName=ReMOSD"],
+            "problemMatcher": ["$msCompile"],
+            "presentation": { "reveal": "always" },
+            "group": "build",
+        },
+        {
+            "label": "Publish ReVOSD",
+            "command": "dotnet",
+            "args": ["publish", "ReMOSD.cs", "-p:AssemblyName=ReVOSD"],
+            "problemMatcher": ["$msCompile"],
+            "presentation": { "reveal": "always" },
+            "group": "build",
+        },
+        {
+            "label": "Publish",
+            "dependsOn": ["Publish ReMOSD", "Publish ReVOSD"],
+            "group": "build",
+        }
+    ]
 }
