@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ReMOSD.csproj" />
+  <Project Path="ReVOSD.csproj" />
+</Solution>

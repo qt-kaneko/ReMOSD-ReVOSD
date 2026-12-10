@@ -1,0 +1,43 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  id-token: write
+  contents: write
+  attestations: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+          check-latest: false
+
+      - name: Publish
+        run: dotnet publish ReMOSD-ReVOSD.slnx
+
+      - name: Generate artifact attestation
+        uses: actions/attest@v4
+        with:
+          subject-path: |
+            artifacts/publish/ReMOSD/release/ReMOSD.exe
+            artifacts/publish/ReVOSD/release/ReVOSD.exe
+
+      - name: Upload GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ github.ref_name }}" \
+            artifacts/publish/ReMOSD/release/ReMOSD.exe \
+            artifacts/publish/ReVOSD/release/ReVOSD.exe \
+            --generate-notes

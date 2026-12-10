@@ -1,0 +1,8 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <ApplicationIcon>assets/ReMOSD.ico</ApplicationIcon>
+    <DefineConstants>$(DefineConstants);REMOSD</DefineConstants>
+  </PropertyGroup>
+
+</Project>

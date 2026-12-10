@@ -1,0 +1,8 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <ApplicationIcon>assets/ReVOSD.ico</ApplicationIcon>
+    <DefineConstants>$(DefineConstants);REVOSD</DefineConstants>
+  </PropertyGroup>
+
+</Project>

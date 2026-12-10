@@ -1,22 +1,13 @@
-#:property TargetFramework=net462
-#:property PublishRelease=true
-#:property LangVersion=latest
-#:property OutputType=WinExe
-#:property PublishAot=false
-#:property DefineConstants=$(DefineConstants);$(AssemblyName)
-#:property ApplicationIcon=assets/icon.ico
-#:package Microsoft.Windows.CsWin32@*
-
 using Windows.Win32.Foundation;
 using Windows.Win32.Graphics.Gdi;
 using static Windows.Win32.PInvoke;
 using static Windows.Win32.System.SystemServices.APPCOMMAND_ID;
 using static Windows.Win32.Graphics.Gdi.GDI_REGION_TYPE;
 
-#if ReMOSD
+#if REMOSD
     const int CroppedWidth = 65;
     const int CroppedHeight = 140;
-#elif ReVOSD
+#elif REVOSD
     const int CroppedWidth = 0;
     const int CroppedHeight = 0;
 #endif
@@ -76,7 +67,7 @@ static void ShowError(Exception ex)
     Console.WriteLine($"""
         {ex}
 
-        Please report the issue at: github.com/qt-kaneko/remosd/issues
+        Please report the issue at: github.com/qt-kaneko/remosd-revosd/issues
 
         Press any key to close this window . . .
         """);
