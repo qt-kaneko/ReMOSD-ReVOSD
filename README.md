@@ -1,28 +1,32 @@
-# Remove Media (Volume) On-Screen Display (ReMOSD / ReVOSD)
-[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/qt-kaneko/remosd/total?style=for-the-badge&logo=github&color=%2315A3C7&label=total%20downloads)](https://github.com/qt-kaneko/ReMOSD/releases/latest)
+# Remove Media/Volume OSD
 
-ReMOSD is an optimized application to hide the Windows Media On-Screen Display (OSD). It doesn't run in the background and does all the work on launch.
+[![Total Downloads](https://img.shields.io/github/downloads/qt-kaneko/remosd-revosd/total?style=for-the-badge&logo=github&color=%2315A3C7&label=total%20downloads)](../../releases)
 
-> Also check out [ReVOSD](https://github.com/qt-kaneko/ReMOSD/releases/latest/download/ReVOSD.exe) to remove the Volume OSD entirely!
+ReMOSD is a tool that removes the Media On-Screen Display (OSD) on Windows. It does all its work on launch and doesn't run in the background.
 
-P.S. The application will trigger the Media OSD when launched; this is necessary for it to work.
+> [!TIP]
+> Also check out [ReVOSD](../../releases/latest/download/ReVOSD.exe) to remove the Volume OSD entirely!
+
 | Before | After |
 | :---: | :---: |
 | ![Before](docs/assets/before.png) | ![After](docs/assets/after.png) |
 
-## How To Basic
-### How to install
-1) Download the latest [ReMOSD](https://github.com/qt-kaneko/ReMOSD/releases/latest/download/ReMOSD.exe) / [ReVOSD](https://github.com/qt-kaneko/ReMOSD/releases/latest/download/ReVOSD.exe) release.
-2) [Open the autostart folder](#how-to-open-the-autostart-folder) and move the downloaded `.exe` file there if you want to auto-hide the Media OSD on OS startup.
-3) Done!
+## How to install
 
-### How to uninstall
-1) [Restore the default Media OSD view](#how-to-restore-the-default-media-osd-view).
-2) If you added the program to the [autostart folder](#how-to-open-the-autostart-folder), delete it from there. Otherwise, delete the program from the folder where you downloaded it.
-3) Done!
+1. Download the latest [ReMOSD](../../releases/latest/download/ReMOSD.exe) or [ReVOSD](../../releases/latest/download/ReVOSD.exe) release.
+2. [Open the Startup folder](#how-to-open-the-startup-folder) and move the downloaded `.exe` file there if you want to hide the OSD on boot.
 
-### How to open the autostart folder
-Press `Win+R`, type `shell:startup`, and press `Enter`. The autostart folder should open.
+## How to uninstall
 
-### How to restore the default Media OSD view
-Just run ReMOSD again.
+1. [Restore the default OSD](#how-to-restore-the-default-osd).
+2. Delete the `.exe` file from the [Startup folder](#how-to-open-the-startup-folder) or wherever you saved it.
+
+## How to open the Startup folder
+
+- Press `Win + R`.
+- Type `shell:startup`.
+- Press `Enter`.
+
+## How to restore the default OSD
+
+Simply run ReMOSD or ReVOSD again.
